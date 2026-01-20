@@ -1,0 +1,28 @@
+{
+  "name": "JSONPlaceholder",
+  "base_url": "https://jsonplaceholder.typicode.com",
+  "endpoints": [
+    {
+      "name": "get_user",
+      "method": "GET",
+      "path": "/users/{user_id}",
+      "description": "获取用户信息",
+      "parameters": {
+        "path": ["user_id"],
+        "query": [],
+        "body": []
+      }
+    },
+    {
+      "name": "create_post",
+      "method": "POST",
+      "path": "/posts",
+      "description": "创建新文章",
+      "parameters": {
+        "path": [],
+        "query": [],
+        "body": ["title", "body", "userId"]
+      }
+    }
+  ]
+}
